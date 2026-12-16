@@ -6,7 +6,6 @@ class Solution {
                 l=nums[i];
             }
         }
-        return l;
-    
+        return l;  
     }
 }
